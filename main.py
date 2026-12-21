@@ -11,7 +11,8 @@ to 1,000 digits each, so parity is decided from the token's last
 byte before any int() conversion: odd tokens, however huge, are
 never converted at all. Even tokens convert exactly (Python int)
 and square exactly; the answer stays within the default
-int-to-text digit limit.
+int-to-text digit limit. Revised once by hand: parity from the
+last byte, so odd thousand-digit tokens are never converted.
 """
 import os
 
